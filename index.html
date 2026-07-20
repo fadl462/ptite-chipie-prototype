@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>P'tite Chipie — Savons artisanaux suisses, fabriqués à Reconvilier</title>
+<meta name="description" content="Savons artisanaux saponifiés à froid dans le Jura bernois. Huiles végétales biologiques, sans huile de palme, séchés en cave durant 9 mois.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="utility-bar">
+  <strong>Livraison rapide en Suisse</strong><span class="sep">·</span>Fabrication artisanale depuis 2018<span class="sep">·</span>Saponifié à froid, Reconvilier (JU)
+</div>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="header-left">
+      <button class="nav-toggle" aria-label="Ouvrir le menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" width="18" height="18"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+      <button class="search-trigger" data-search-open>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <span>Rechercher un savon…</span>
+      </button>
+    </div>
+
+    <a href="index.html" class="logo-link" aria-label="P'tite Chipie — Accueil">
+      <img src="assets/logo.png" alt="P'tite Chipie, savon artisanal">
+    </a>
+
+    <div class="header-right">
+      <button class="lang-select" aria-label="Choisir la langue">
+        FR <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="6 9 12 15 18 9"/></svg>
+      </button>
+      <a href="#" class="icon-btn" aria-label="Mes favoris">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s-7.5-4.6-10-9.3C.4 8.1 2 4.5 5.6 4c2-.3 3.9.7 5 2.3C11.6 4.7 13.6 3.7 15.5 4c3.6.5 5.2 4.1 3.6 7.7C19.5 16.4 12 21 12 21z"/></svg>
+      </a>
+      <a href="#" class="icon-btn" data-cart-icon aria-label="Panier">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 6h16l-1.5 11a2 2 0 0 1-2 1.7H7.5a2 2 0 0 1-2-1.7L4 6z"/><path d="M8 6a4 4 0 0 1 8 0"/></svg>
+        <span class="badge" data-cart-badge>0</span>
+      </a>
+    </div>
+  </div>
+</header>
+
+<nav class="site-nav">
+  <div class="wrap">
+    <ul>
+      <li><a href="index.html" class="active">Accueil</a></li>
+      <li><a href="#histoire">Notre histoire</a></li>
+      <li><a href="#savons">Nos savons</a></li>
+      <li><a href="#">Coffrets</a></li>
+      <li><a href="#">Cosmétiques</a></li>
+      <li><a href="#">Blog</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- HERO SLIDER -->
+<section class="hero" aria-label="Mise en avant">
+  <div class="hero-slide is-active">
+    <div class="art art-atelier"><div class="soap-mark"></div></div>
+    <div class="hero-content">
+      <span class="eyebrow">Fabriqué à Reconvilier, Jura bernois</span>
+      <h1>Le temps fait le savon.</h1>
+      <p>Saponifiés à froid puis affinés jusqu'à 9 mois en cave, nos savons sont pensés pour durer — sur la peau comme dans le temps.</p>
+      <a href="#savons" class="btn">Découvrir nos savons</a>
+    </div>
+  </div>
+  <div class="hero-slide">
+    <div class="art art-olive"><div class="soap-mark"></div></div>
+    <div class="hero-content">
+      <span class="eyebrow">100% huiles végétales</span>
+      <h1>Sans huile de palme.</h1>
+      <p>Huile d'olive et huile de baies de laurier de première pression à froid, priorité donnée aux filières suisses et européennes.</p>
+      <a href="#histoire" class="btn light">Notre histoire</a>
+    </div>
+  </div>
+  <div class="hero-slide">
+    <div class="art art-branch"><div class="soap-mark"></div></div>
+    <div class="hero-content">
+      <span class="eyebrow">Presque zéro déchet</span>
+      <h1>Pensé pour la terre.</h1>
+      <p>Un emballage minimal, des ingrédients biologiques et une fabrication locale, à taille humaine.</p>
+      <a href="#savons" class="btn outline">Voir la collection</a>
+    </div>
+  </div>
+
+  <button class="hero-arrow prev" aria-label="Précédent">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>
+  </button>
+  <button class="hero-arrow next" aria-label="Suivant">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+  </button>
+  <div class="hero-dots">
+    <button class="is-active" aria-label="Diapositive 1"></button>
+    <button aria-label="Diapositive 2"></button>
+    <button aria-label="Diapositive 3"></button>
+  </div>
+</section>
+
+<!-- BRAND STORY -->
+<section id="histoire">
+  <div class="wrap story reveal">
+    <div class="story-media">
+      <div class="art-block art-hands" style="aspect-ratio:4/5;"></div>
+      <span class="frame-tag">Atelier · Reconvilier</span>
+    </div>
+    <div class="story-text">
+      <span class="eyebrow">Bienvenue chez P'tite Chipie</span>
+      <h2>L'art du savon artisanal suisse</h2>
+      <p>Tout commence dans un petit atelier niché au cœur du Jura bernois. Là, chaque pain de savon est coulé à la main, sans hâte, selon la méthode de saponification à froid — un procédé lent qui préserve la glycérine naturelle et les bienfaits des huiles végétales.</p>
+      <p>Nous n'utilisons que des huiles biologiques de première pression à froid, en donnant la priorité aux filières suisses et européennes, et jamais d'huile de palme. Chaque recette est pensée pour une peau, une saison, une envie : peaux sensibles, cheveux, mains abîmées par le travail du bois ou du jardin.</p>
+      <p>Le résultat n'est pas un produit fini en quelques heures, mais un savon qui a pris le temps de mûrir — parfois plusieurs mois en cave — avant de rejoindre votre salle de bain.</p>
+      <a href="#" class="btn">En savoir plus</a>
+    </div>
+  </div>
+</section>
+
+<!-- WHY CHOOSE US -->
+<section class="section-warm">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Pourquoi choisir p'tite Chipie</span>
+      <h2>Une exigence à chaque étape</h2>
+      <div class="maturation-line"><span class="mark"></span></div>
+    </div>
+    <div class="value-grid reveal">
+      <div class="value-card">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M12 3c-3 3-6 6-6 10a6 6 0 0 0 12 0c0-4-3-7-6-10z"/></svg>
+        <h3>Ingrédients naturels</h3>
+        <p>Huiles végétales biologiques, sans additifs superflus.</p>
+      </div>
+      <div class="value-card">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg>
+        <h3>Fabrication artisanale</h3>
+        <p>Saponifié à froid et affiné en cave jusqu'à 9 mois.</p>
+      </div>
+      <div class="value-card">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M12 2l2.5 6.5L21 9l-5 4.5L17.5 21 12 17l-5.5 4L8 13.5 3 9l6.5-.5z"/></svg>
+        <h3>Fabriqué en Suisse</h3>
+        <p>Atelier à Reconvilier, dans le Jura bernois.</p>
+      </div>
+      <div class="value-card">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M4 12a8 8 0 0 1 14-5M20 12a8 8 0 0 1-14 5M17 4v4h-4M7 20v-4h4"/></svg>
+        <h3>Respectueux de la nature</h3>
+        <p>Sans huile de palme, emballage presque zéro déchet.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MATURATION TIMELINE -->
+<section>
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">De l'huile au savon</span>
+      <h2>Le parcours d'un pain de savon</h2>
+    </div>
+    <div class="process reveal">
+      <div class="process-step">
+        <span class="dot"></span>
+        <span class="month">Jour 1</span>
+        <h4>Cuisson au chaudron</h4>
+        <p>Huile d'olive et huile de baies de laurier, cuites lentement.</p>
+      </div>
+      <div class="process-step">
+        <span class="dot"></span>
+        <span class="month">Jour 3</span>
+        <h4>Coulage à la main</h4>
+        <p>La pâte est étalée et découpée en pains, un à un.</p>
+      </div>
+      <div class="process-step">
+        <span class="dot"></span>
+        <span class="month">Mois 1–8</span>
+        <h4>Séchage en cave</h4>
+        <p>Les pains maturent lentement, à l'abri de la lumière.</p>
+      </div>
+      <div class="process-step">
+        <span class="dot"></span>
+        <span class="month">Mois 9</span>
+        <h4>Prêt à partir</h4>
+        <p>Contrôlé, emballé sobrement, puis expédié depuis le Jura.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURED PRODUCTS -->
+<section id="savons" class="section-warm">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Nos savons les plus appréciés</span>
+      <h2>La collection du moment</h2>
+      <div class="maturation-line"><span class="mark"></span></div>
+    </div>
+    <div class="product-grid reveal">
+
+      <article class="product-card">
+        <div class="product-media">
+          <div class="art-block art-alep"><div class="soap-mark"></div></div>
+          <button class="wishlist-btn" aria-label="Ajouter aux favoris">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7.5-4.6-10-9.3C.4 8.1 2 4.5 5.6 4c2-.3 3.9.7 5 2.3C11.6 4.7 13.6 3.7 15.5 4c3.6.5 5.2 4.1 3.6 7.7C19.5 16.4 12 21 12 21z"/></svg>
+          </button>
+          <button class="quick-add" data-quick-add="Savon d'Alep d'Ici 40%">Ajouter au panier</button>
+        </div>
+        <a href="produit.html" class="product-info">
+          <span class="cat">Visage &amp; corps</span>
+          <h3>Savon d'Alep d'Ici 40%</h3>
+          <div class="stars">★★★★★</div>
+          <div class="price">CHF 12.50</div>
+        </a>
+      </article>
+
+      <article class="product-card">
+        <div class="product-media">
+          <div class="art-block art-lavande"><div class="soap-mark"></div></div>
+          <button class="wishlist-btn" aria-label="Ajouter aux favoris">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7.5-4.6-10-9.3C.4 8.1 2 4.5 5.6 4c2-.3 3.9.7 5 2.3C11.6 4.7 13.6 3.7 15.5 4c3.6.5 5.2 4.1 3.6 7.7C19.5 16.4 12 21 12 21z"/></svg>
+          </button>
+          <button class="quick-add" data-quick-add="Savon Lavande">Ajouter au panier</button>
+        </div>
+        <a href="#" class="product-info">
+          <span class="cat">Corps</span>
+          <h3>Savon Lavande</h3>
+          <div class="stars">★★★★★</div>
+          <div class="price">CHF 10.00</div>
+        </a>
+      </article>
+
+      <article class="product-card">
+        <div class="product-media">
+          <div class="art-block art-olive"><div class="soap-mark"></div></div>
+          <button class="wishlist-btn" aria-label="Ajouter aux favoris">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7.5-4.6-10-9.3C.4 8.1 2 4.5 5.6 4c2-.3 3.9.7 5 2.3C11.6 4.7 13.6 3.7 15.5 4c3.6.5 5.2 4.1 3.6 7.7C19.5 16.4 12 21 12 21z"/></svg>
+          </button>
+          <button class="quick-add" data-quick-add="Savon Olive">Ajouter au panier</button>
+        </div>
+        <a href="#" class="product-info">
+          <span class="cat">Visage &amp; corps</span>
+          <h3>Savon Olive</h3>
+          <div class="stars">★★★★★</div>
+          <div class="price">CHF 8.90</div>
+        </a>
+      </article>
+
+      <article class="product-card">
+        <div class="product-media">
+          <div class="art-block art-karite"><div class="soap-mark"></div></div>
+          <button class="wishlist-btn" aria-label="Ajouter aux favoris">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7.5-4.6-10-9.3C.4 8.1 2 4.5 5.6 4c2-.3 3.9.7 5 2.3C11.6 4.7 13.6 3.7 15.5 4c3.6.5 5.2 4.1 3.6 7.7C19.5 16.4 12 21 12 21z"/></svg>
+          </button>
+          <button class="quick-add" data-quick-add="Savon Karité">Ajouter au panier</button>
+        </div>
+        <a href="#" class="product-info">
+          <span class="cat">Mains &amp; corps</span>
+          <h3>Savon Karité</h3>
+          <div class="stars">★★★★★</div>
+          <div class="price">CHF 11.90</div>
+        </a>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- EDITORIAL BANNER -->
+<section class="editorial">
+  <div class="art art-cellar" style="position:absolute; inset:0;"></div>
+  <div class="editorial-content">
+    <span class="eyebrow">Une fabrication traditionnelle</span>
+    <h2>Chaque savon raconte une histoire.</h2>
+    <a href="#histoire" class="btn light">Découvrir</a>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section>
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Avis clients</span>
+      <h2>Ce qu'on en dit</h2>
+    </div>
+    <div class="testi-track reveal">
+      <div class="testi-card">
+        <span class="testi-quote">"</span>
+        <div class="stars">★★★★★</div>
+        <p>Un savon excellent, on sent tout de suite la différence avec les produits industriels. Ma peau vous remercie.</p>
+        <div class="testi-person">
+          <div class="testi-avatar"></div>
+          <div><strong>Aline B.</strong><span>Bienne</span></div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <span class="testi-quote">"</span>
+        <div class="stars">★★★★★</div>
+        <p>Livraison rapide et soignée. On sent le savoir-faire artisanal dès qu'on ouvre le paquet.</p>
+        <div class="testi-person">
+          <div class="testi-avatar"></div>
+          <div><strong>Marc R.</strong><span>Fribourg</span></div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <span class="testi-quote">"</span>
+        <div class="stars">★★★★★</div>
+        <p>Très bonne qualité, parfait pour ma peau sensible. Je ne reviendrai plus aux savons du commerce.</p>
+        <div class="testi-person">
+          <div class="testi-avatar"></div>
+          <div><strong>Sophie L.</strong><span>Delémont</span></div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <span class="testi-quote">"</span>
+        <div class="stars">★★★★★</div>
+        <p>Le savon d'Alep 40% a vraiment calmé mes irritations. Un produit honnête et bien fait.</p>
+        <div class="testi-person">
+          <div class="testi-avatar"></div>
+          <div><strong>Julien P.</strong><span>Neuchâtel</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INSTAGRAM GALLERY -->
+<section class="section-warm">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">@ptitechipie</span>
+      <h2>La vie de l'atelier</h2>
+    </div>
+    <div class="insta-grid reveal">
+      <div class="insta-item"><div class="art-block art-insta-1"></div><div class="insta-overlay">Voir Instagram</div></div>
+      <div class="insta-item"><div class="art-block art-insta-2"></div><div class="insta-overlay">Voir Instagram</div></div>
+      <div class="insta-item"><div class="art-block art-insta-3"></div><div class="insta-overlay">Voir Instagram</div></div>
+      <div class="insta-item"><div class="art-block art-insta-4"></div><div class="insta-overlay">Voir Instagram</div></div>
+      <div class="insta-item"><div class="art-block art-insta-5"></div><div class="insta-overlay">Voir Instagram</div></div>
+      <div class="insta-item"><div class="art-block art-insta-6"></div><div class="insta-overlay">Voir Instagram</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- NEWSLETTER -->
+<section>
+  <div class="wrap">
+    <div class="newsletter-card reveal">
+      <span class="eyebrow">Newsletter</span>
+      <h2>Recevez nos nouveautés</h2>
+      <p>Nouvelles recettes, coulisses de l'atelier et offres réservées à nos abonnés.</p>
+      <form class="newsletter-form">
+        <input type="email" placeholder="Votre adresse e-mail" required>
+        <button type="submit" class="btn light">S'inscrire</button>
+      </form>
+      <p class="form-note"></p>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="assets/logo.png" alt="P'tite Chipie">
+        <p>Savon artisanal, fabriqué à la main à Reconvilier, dans le Jura bernois.</p>
+        <div class="social-row">
+          <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg></a>
+          <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M15 8h-2a2 2 0 0 0-2 2v10M9 13h6"/></svg></a>
+          <a href="#" aria-label="Pinterest"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M9 17c1-2 2-6 2-8a2 2 0 0 1 4 0c0 1.5-1 3-2 3"/></svg></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>P'tite Chipie</h4>
+        <ul>
+          <li><a href="#histoire">Notre histoire</a></li>
+          <li><a href="#">Nos valeurs</a></li>
+          <li><a href="#">Fabrication suisse</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Informations</h4>
+        <ul>
+          <li><a href="#">Livraison</a></li>
+          <li><a href="#">Paiement</a></li>
+          <li><a href="#">FAQ</a></li>
+          <li><a href="#">CGV</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Service client</h4>
+        <ul>
+          <li><a href="#">Contact</a></li>
+          <li><a href="#">Politique de confidentialité</a></li>
+          <li><a href="#">Retours</a></li>
+          <li><a href="#">Suivi de commande</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 P'tite Chipie — Reconvilier, Suisse</span>
+      <span>Prototype conçu pour démonstration</span>
+    </div>
+  </div>
+</footer>
+
+<div class="search-overlay">
+  <div class="search-panel">
+    <input type="text" placeholder="Rechercher : « savon lavande »…">
+    <p class="search-hint">Appuyez sur Échap pour fermer</p>
+  </div>
+</div>
+
+<div class="toast"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="20 6 9 17 4 12"/></svg><span></span></div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
