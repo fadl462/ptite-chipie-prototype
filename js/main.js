@@ -61,6 +61,7 @@ document.addEventListener('DOMContentLoaded', () => {
   document.querySelectorAll('.wishlist-btn').forEach(btn => {
     btn.addEventListener('click', (e) => {
       e.preventDefault();
+      e.stopPropagation();
       btn.classList.toggle('is-active');
       showToast(btn.classList.contains('is-active') ? 'Ajouté aux favoris' : 'Retiré des favoris');
     });
@@ -69,6 +70,7 @@ document.addEventListener('DOMContentLoaded', () => {
   document.querySelectorAll('[data-quick-add]').forEach(btn => {
     btn.addEventListener('click', (e) => {
       e.preventDefault();
+      e.stopPropagation();
       addToCart(btn.dataset.quickAdd);
     });
   });

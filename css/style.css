@@ -451,7 +451,7 @@ section{ padding:96px 0; }
 @media (max-width:1020px){ .product-grid{ grid-template-columns:repeat(2,1fr); } }
 @media (max-width:520px){ .product-grid{ grid-template-columns:1fr; } }
 
-.product-card{ position:relative; }
+.product-card{ position:relative; display:block; }
 .product-media{
   position:relative;
   aspect-ratio:3/4;
