@@ -148,13 +148,16 @@ document.addEventListener('DOMContentLoaded', () => {
 
   /* ---------- Thumbnail gallery ---------- */
   const thumbs = document.querySelectorAll('.thumb');
-  const mainArt = document.querySelector('.main-media .art-block');
+  const mainImg = document.querySelector('.main-media .photo-fill');
   thumbs.forEach(t => {
     t.addEventListener('click', () => {
       thumbs.forEach(x => x.classList.remove('is-active'));
       t.classList.add('is-active');
-      if (mainArt) {
-        mainArt.className = 'art-block ' + t.dataset.art;
+      if (mainImg) {
+        const pos = t.dataset.pos || 'center';
+        const positions = { center: 'center', top: 'top', left: 'left', bottom: 'bottom' };
+        mainImg.style.objectPosition = positions[pos] || 'center';
+        mainImg.style.transform = pos === 'center' ? 'none' : 'scale(1.4)';
       }
     });
   });

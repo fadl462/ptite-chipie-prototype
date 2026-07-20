@@ -787,16 +787,17 @@ section{ padding:96px 0; }
    named so swapping is a one-line change per image.
    ========================================================= */
 .art-block{ background-color:var(--bg-warm); position:relative; overflow:hidden; }
-.art-block::after{
-  content:""; position:absolute; inset:0;
-  background-image:
-    radial-gradient(circle at 30% 25%, rgba(255,255,255,.5), transparent 55%),
-    radial-gradient(circle at 75% 80%, rgba(0,0,0,.08), transparent 60%);
+.photo-fill{
+  position:absolute; inset:0;
+  width:100%; height:100%;
+  object-fit:cover;
+  object-position:center;
 }
 .art-alep{ background:linear-gradient(155deg,#DCC79A 0%,#B99257 42%,#7C6236 100%); }
 .art-lavande{ background:linear-gradient(155deg,#D9CFE0 0%,#A996C4 45%,#6C5A8E 100%); }
 .art-olive{ background:linear-gradient(155deg,#DDE2C6 0%,#AEBB84 45%,#5F6E42 100%); }
 .art-karite{ background:linear-gradient(155deg,#F2E4CF 0%,#DCB98A 45%,#96703F 100%); }
+.art-calendula{ background:linear-gradient(155deg,#F3E7B8 0%,#E0B95C 45%,#A67C2E 100%); }
 .art-atelier{ background:linear-gradient(160deg,#E7E0CE 0%,#C4B48D 40%,#7C6A47 75%,#493E29 100%); }
 .art-cellar{ background:linear-gradient(165deg,#403A2B 0%,#2A2620 55%,#161310 100%); }
 .art-hands{ background:linear-gradient(150deg,#E9DCC0 0%,#C7A972 50%,#8A6C3F 100%); }
